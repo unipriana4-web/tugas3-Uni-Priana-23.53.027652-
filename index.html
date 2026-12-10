@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Uni Priana | Beranda</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px 8%;
+            background: #ffffff;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand {
+            font-size: 21px;
+            font-weight: 700;
+            color: #2563eb;
+        }
+
+        .brand span {
+            font-size: 14px;
+            color: #64748b;
+            font-weight: 400;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #475569;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #eff6ff;
+            color: #2563eb;
+        }
+
+        nav a.active {
+            background: #2563eb;
+            color: white;
+        }
+
+        /* Hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 45px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        /* Foto Profil */
+        .profile {
+            width: 300px;
+            height: 360px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 5px solid #dbeafe;
+            background: #ffffff;
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+            flex-shrink: 0;
+        }
+
+        .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+            display: block;
+        }
+
+        /* Tombol */
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        /* Responsif */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero-content {
+                width: 100%;
+            }
+
+            .profile {
+                width: 250px;
+                height: 320px;
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="brand">
+            UP
+            <span>| Personal Learning Website</span>
+        </div>
+
+        <!-- Navigasi -->
+        <nav>
+            <a href="index.html" class="active">Beranda</a>
+            <a href="materi.html">Materi Cloud</a>
+            <a href="portofolio.html">Portofolio</a>
+        </nav>
+
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <!-- Informasi Profil -->
+            <div class="hero-content">
+
+                <span class="tag">
+                    Mahasiswa Ilmu Komputer
+                </span>
+
+                <h1>
+                    Halo, saya
+                    <span style="color:#2563eb">
+                        Uni Priana.
+                    </span>
+                </h1>
+
+                <p>
+                    Selamat datang di website pribadi saya.
+                    Website ini menjadi ruang untuk memperkenalkan
+                    diri, mendokumentasikan pembelajaran, dan berbagi
+                    hasil tugas selama perkuliahan.
+                </p>
+
+                <p>
+                    <b>NIM:</b> 23.53.027652
+                    <br>
+                    <b>Program Studi:</b> Ilmu Komputer
+                    <br>
+                    <b>Universitas:</b>
+                    Universitas Muhammadiyah Palangka Raya
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a class="btn" href="materi.html">
+                        Pelajari Materi
+                    </a>
+
+                    <a class="btn secondary" href="portofolio.html">
+                        Lihat Portofolio
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Foto Profil -->
+            <div class="profile">
+
+                <img
+                    src="assets/css/images/Uni.png"
+                    alt="Foto profil Uni Priana"
+                    onerror="this.onerror=null; this.src='assets/images/Uni.png';">
+
+            </div>
+
+        </section>
+
+        <!-- Informasi Website -->
+        <h2 class="section-title">
+            Jelajahi Website
+        </h2>
+
+        <section class="cards">
+
+            <!-- Materi Cloud -->
+            <article class="card">
+
+                <h3>☁️ Materi Komputasi Awan</h3>
+
+                <p class="muted">
+                    Mengenal cloud computing, model layanan,
+                    manfaat, dan risiko teknologi komputasi awan.
+                </p>
+
+                <a href="materi.html">
+                    Pelajari Materi →
+                </a>
+
+            </article>
+
+            <!-- Portofolio -->
+            <article class="card">
+
+                <h3>📚 Portofolio Tugas</h3>
+
+                <p class="muted">
+                    Dokumentasi dan kumpulan hasil tugas
+                    selama proses pembelajaran perkuliahan.
+                </p>
+
+                <a href="portofolio.html">
+                    Lihat Portofolio →
+                </a>
+
+            </article>
+
+            <!-- Tujuan -->
+            <article class="card">
+
+                <h3>🎯 Tujuan Website</h3>
+
+                <p class="muted">
+                    Menjadi media untuk terus belajar,
+                    berkembang, berbagi pengetahuan, dan
+                    memanfaatkan teknologi secara bertanggung jawab.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Uni Priana | Personal Learning Website
+    </footer>
+
+</body>
+</html>

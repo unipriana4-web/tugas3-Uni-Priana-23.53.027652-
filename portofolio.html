@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Uni Priana</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #1e293b;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .logo span {
+            color: #64748b;
+            font-weight: normal;
+            font-size: 14px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #475569;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #2563eb;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 75px 20px 40px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #2563eb;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            color: #0f172a;
+        }
+
+        .hero p {
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* Portfolio */
+        .portfolio {
+            max-width: 1000px;
+            margin: 20px auto 80px;
+            padding: 0 25px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(15,23,42,0.06);
+            border: 1px solid #e8edf5;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px rgba(37,99,235,0.12);
+        }
+
+        .icon {
+            width: 65px;
+            height: 65px;
+            background: #eff6ff;
+            color: #2563eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .card h2 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.8;
+            font-size: 14px;
+            min-height: 75px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #2563eb;
+            color: white;
+            padding: 13px 22px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            font-size: 13px;
+            border-top: 1px solid #e2e8f0;
+            background: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .portfolio {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            UP <span>| Personal Learning Website</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="materi.html">Materi Cloud</a>
+            <a href="portofolio.html" class="active">Portofolio</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <span class="tag">KARYA AKADEMIK</span>
+        <h1>Portofolio Tugas</h1>
+        <p>
+            Dokumentasi dan hasil pembelajaran selama perkuliahan.<br>
+            Berikut beberapa tugas yang telah saya kerjakan.
+        </p>
+    </section>
+
+    <main class="portfolio">
+
+        <!-- Tugas 1 -->
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h2>Tugas 1</h2>
+            <p>
+                Website pribadi Uni Priana sebagai media
+                perkenalan diri dan dokumentasi pembelajaran.
+            </p>
+
+            <a href="https://sites.google.com/view/unipriana2353027652/home"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                Buka Tugas 1 →
+            </a>
+        </div>
+
+        <!-- Tugas 2 -->
+        <div class="card">
+            <div class="icon">📁</div>
+            <h2>Tugas 2</h2>
+            <p>
+                Dokumentasi dan hasil pengerjaan Tugas 2
+                sebagai bagian dari kegiatan pembelajaran.
+            </p>
+
+            <a href="https://drive.google.com/drive/folders/1_D1lijjUDO4Jxrz3qemijMQcF3cW42vG?usp=drive_link"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">
+                Buka Tugas 2 →
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 Uni Priana | Website Pembelajaran Komputasi Awan
+    </footer>
+
+</body>
+</html>
